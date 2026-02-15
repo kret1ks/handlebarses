@@ -19,7 +19,7 @@
   "bugs": {
     "url": "https://github.com/kret1ks/handlebarses/issues"
   },
-  "homepage": "https://github.com/kret1ks/handlebarses#readme",
+  "homepage": "https://github.com/kret1ks/handlebarses",
   "devDependencies": {
     "parcel": "^2.16.4"
   },
